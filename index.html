@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DARION — The Art of Modern Interior Living</title>
+  <meta name="description" content="Premium furniture for modern living spaces. Discover DARION's curated collection of luxury furniture and interior design pieces." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <header id="navbar-wrapper" role="banner">
+    <nav id="navbar" aria-label="Main navigation">
+      <!-- Logo -->
+      <a href="/" class="navbar-logo" aria-label="DARION Home">DARION</a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="nav-links" role="list">
+        <li class="nav-item has-dropdown">
+          <a href="#" class="nav-link active">Home <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#" class="nav-link">Shop <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#" class="nav-link">Product <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#" class="nav-link">Blog <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#" class="nav-link">Featured <i data-lucide="chevron-down" class="nav-chevron"></i></a>
+        </li>
+      </ul>
+
+      <!-- Nav Icons -->
+      <div class="nav-icons" role="group" aria-label="User actions">
+        <button class="nav-icon-btn" aria-label="Search">
+          <i data-lucide="search"></i>
+        </button>
+        <button class="nav-icon-btn" aria-label="Account">
+          <i data-lucide="user"></i>
+        </button>
+        <button class="nav-icon-btn" aria-label="Wishlist (0 items)">
+          <span class="icon-badge-wrapper">
+            <i data-lucide="heart"></i>
+            <span class="icon-badge" aria-hidden="true">0</span>
+          </span>
+        </button>
+        <button class="nav-icon-btn" aria-label="Cart (0 items)">
+          <span class="icon-badge-wrapper">
+            <i data-lucide="shopping-bag"></i>
+            <span class="icon-badge" aria-hidden="true">0</span>
+          </span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════ -->
+    <section id="hero" class="hero-section" aria-label="Hero banner">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&auto=format&fit=crop&q=80"
+          alt="Modern luxury living room interior with warm lighting"
+          class="hero-img"
+          loading="eager"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-btn carousel-btn--left" aria-label="Previous slide">
+        <i data-lucide="chevron-left"></i>
+      </button>
+      <button class="carousel-btn carousel-btn--right" aria-label="Next slide">
+        <i data-lucide="chevron-right"></i>
+      </button>
+
+      <!-- Hero Content -->
+      <div class="hero-content animate-fade-up">
+        <p class="hero-eyebrow">Premium Furniture Collection</p>
+        <h1 class="hero-headline">The Art of Modern Interior Living</h1>
+        <p class="hero-sub">Curated pieces that transform spaces into sanctuaries of style and comfort.</p>
+        <div class="hero-ctas">
+          <a href="#bestseller" class="btn btn-white">Shop Now</a>
+          <a href="#categories" class="btn btn-outline-white">Explore All</a>
+        </div>
+      </div>
+
+      <!-- Slide Indicators -->
+      <div class="hero-dots" aria-label="Slide indicators">
+        <span class="hero-dot active"></span>
+        <span class="hero-dot"></span>
+        <span class="hero-dot"></span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FEATURE BAR
+    ═══════════════════════════════════════ -->
+    <section id="feature-bar" class="feature-bar" aria-label="Store features">
+      <div class="feature-bar-inner">
+        <div class="feature-item">
+          <i data-lucide="truck" class="feature-icon"></i>
+          <div class="feature-text">
+            <span class="feature-title">Free Shipping</span>
+            <span class="feature-sub">On orders over $50</span>
+          </div>
+        </div>
+        <div class="feature-divider" aria-hidden="true"></div>
+        <div class="feature-item">
+          <i data-lucide="shield-check" class="feature-icon"></i>
+          <div class="feature-text">
+            <span class="feature-title">Quality Assurance</span>
+            <span class="feature-sub">Certified materials only</span>
+          </div>
+        </div>
+        <div class="feature-divider" aria-hidden="true"></div>
+        <div class="feature-item">
+          <i data-lucide="rotate-ccw" class="feature-icon"></i>
+          <div class="feature-text">
+            <span class="feature-title">Easy Returns</span>
+            <span class="feature-sub">Return within 14 days</span>
+          </div>
+        </div>
+        <div class="feature-divider" aria-hidden="true"></div>
+        <div class="feature-item">
+          <i data-lucide="message-circle" class="feature-icon"></i>
+          <div class="feature-text">
+            <span class="feature-title">Support 24/7</span>
+            <span class="feature-sub">Always here to help</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CATEGORY GRID
+    ═══════════════════════════════════════ -->
+    <section id="categories" class="category-section" aria-label="Shop by category">
+      <div class="category-section-header">
+        <div>
+          <p class="section-eyebrow">Browse Collection</p>
+          <h2 class="section-title-dark">Shop by Category</h2>
+        </div>
+        <a href="#" class="btn btn-outline-dark">View All</a>
+      </div>
+      <div class="category-grid" role="list">
+
+        <article class="category-card" role="listitem" tabindex="0" aria-label="Bathroom — 6 items">
+          <img
+            src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=400&auto=format&fit=crop&q=80"
+            alt="Dark luxury bathroom interior with premium fixtures"
+            class="category-img"
+            loading="lazy"
+          />
+          <div class="category-overlay"></div>
+          <div class="category-info">
+            <span class="category-name">Bathroom</span>
+            <span class="category-count">6 items</span>
+          </div>
+        </article>
+
+        <article class="category-card" role="listitem" tabindex="0" aria-label="Chair — 7 items">
+          <img
+            src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&auto=format&fit=crop&q=80"
+            alt="Minimalist black accent chair on gray background"
+            class="category-img"
+            loading="lazy"
+          />
+          <div class="category-overlay"></div>
+          <div class="category-info">
+            <span class="category-name">Chair</span>
+            <span class="category-count">7 items</span>
+          </div>
+        </article>
+
+        <article class="category-card" role="listitem" tabindex="0" aria-label="Decor — 17 items">
+          <img
+            src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&auto=format&fit=crop&q=80"
+            alt="Cozy sofa with decorative pillows in warm tones"
+            class="category-img"
+            loading="lazy"
+          />
+          <div class="category-overlay"></div>
+          <div class="category-info">
+            <span class="category-name">Decor</span>
+            <span class="category-count">17 items</span>
+          </div>
+        </article>
+
+        <article class="category-card" role="listitem" tabindex="0" aria-label="Lamp — 3 items">
+          <img
+            src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=400&auto=format&fit=crop&q=80"
+            alt="Modern pendant lamp hanging in minimal interior"
+            class="category-img"
+            loading="lazy"
+          />
+          <div class="category-overlay"></div>
+          <div class="category-info">
+            <span class="category-name">Lamp</span>
+            <span class="category-count">3 items</span>
+          </div>
+        </article>
+
+        <article class="category-card" role="listitem" tabindex="0" aria-label="Table — 9 items">
+          <img
+            src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=400&auto=format&fit=crop&q=80"
+            alt="Elegant dining table in a modern interior"
+            class="category-img"
+            loading="lazy"
+          />
+          <div class="category-overlay"></div>
+          <div class="category-info">
+            <span class="category-name">Table</span>
+            <span class="category-count">9 items</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         EDITORIAL PROMO
+    ═══════════════════════════════════════ -->
+    <section id="editorial" class="editorial-section" aria-label="Lighting collection feature">
+      <div class="editorial-inner">
+        <!-- Left: Text -->
+        <div class="editorial-text">
+          <p class="section-eyebrow">ENLIGHTEN YOUR HOME</p>
+          <h2 class="editorial-headline">Luminous Living:<br/>Innovative Lighting<br/>Designs</h2>
+          <p class="editorial-body">
+            Most of the style's furniture has a touch of modern European furniture with a simple design to create harmony with the dark interior design. Each piece is crafted to balance aesthetics with everyday functionality.
+          </p>
+          <div class="editorial-stats">
+            <div class="stat-item">
+              <span class="stat-number">2,400+</span>
+              <span class="stat-label">Products</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-number">180+</span>
+              <span class="stat-label">Designers</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-number">50K+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-black">Shop Now</a>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="editorial-image-wrapper">
+          <img
+            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700&auto=format&fit=crop&q=80"
+            alt="Elegant living room with designer sofa and warm ambient lighting"
+            class="editorial-img"
+            loading="lazy"
+          />
+          <div class="editorial-badge">
+            <span class="editorial-badge-title">New Collection</span>
+            <span class="editorial-badge-sub">Spring 2025</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         BESTSELLER GRID
+    ═══════════════════════════════════════ -->
+    <section id="bestseller" class="bestseller-section" aria-label="Bestselling products">
+      <div class="bestseller-inner">
+
+        <!-- Header -->
+        <div class="bestseller-header">
+          <div class="bestseller-header-text">
+            <h2 class="bestseller-title">Bestseller</h2>
+            <p class="bestseller-sub">Experience the best products at our store!</p>
+          </div>
+          <a href="#" class="btn btn-outline-white">View All</a>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="product-grid" role="list">
+
+          <!-- Product 1: Lounge Chair -->
+          <article class="product-card" role="listitem" tabindex="0">
+            <div class="product-badge product-badge--sale" aria-label="11% off">-11%</div>
+            <div class="product-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=300&auto=format&fit=crop&q=80"
+                alt="Wooden frame lounge chair with premium upholstery"
+                class="product-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Lounge Chair</p>
+              <div class="product-price-row">
+                <span class="product-price">$299</span>
+                <span class="product-price-old">$335</span>
+              </div>
+            </div>
+            <button class="product-cart-btn" aria-label="Add Lounge Chair to cart">
+              <i data-lucide="shopping-bag"></i>
+              Add to Cart
+            </button>
+          </article>
+
+          <!-- Product 2: Accent Chair -->
+          <article class="product-card" role="listitem" tabindex="0">
+            <div class="product-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1586158291800-2665f07bba79?w=300&auto=format&fit=crop&q=80"
+                alt="Green velvet accent chair with elegant design"
+                class="product-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Accent Chair</p>
+              <div class="product-price-row">
+                <span class="product-price">$459</span>
+              </div>
+            </div>
+            <button class="product-cart-btn" aria-label="Add Accent Chair to cart">
+              <i data-lucide="shopping-bag"></i>
+              Add to Cart
+            </button>
+          </article>
+
+          <!-- Product 3: Round Table -->
+          <article class="product-card product-card--out-of-stock" role="listitem" tabindex="0">
+            <div class="product-badge product-badge--oos" aria-label="Out of stock">Out of stock</div>
+            <div class="product-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1532372576444-dda954194ad0?w=300&auto=format&fit=crop&q=80"
+                alt="Modern round glass coffee table"
+                class="product-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Round Table</p>
+              <div class="product-price-row">
+                <span class="product-price">$189</span>
+              </div>
+            </div>
+            <button class="product-cart-btn product-cart-btn--disabled" disabled aria-label="Round Table is out of stock">
+              <i data-lucide="x-circle"></i>
+              Out of Stock
+            </button>
+          </article>
+
+          <!-- Product 4: Elephant Stool -->
+          <article class="product-card" role="listitem" tabindex="0">
+            <div class="product-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&auto=format&fit=crop&q=80"
+                alt="Sculptural black elephant stool in minimalist design"
+                class="product-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Elephant Stool</p>
+              <div class="product-price-row">
+                <span class="product-price">$379</span>
+              </div>
+            </div>
+            <button class="product-cart-btn" aria-label="Add Elephant Stool to cart">
+              <i data-lucide="shopping-bag"></i>
+              Add to Cart
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         NEWSLETTER / CTA BANNER
+    ═══════════════════════════════════════ -->
+    <section id="newsletter" class="newsletter-section" aria-label="Newsletter signup">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <p class="section-eyebrow" style="color: var(--color-sand);">Stay in the Loop</p>
+          <h2 class="newsletter-headline">Get 10% Off Your First Order</h2>
+          <p class="newsletter-sub">Join our community for exclusive deals, design inspiration, and early access to new collections.</p>
+        </div>
+        <form class="newsletter-form" aria-label="Newsletter subscription form" onsubmit="handleNewsletter(event)">
+          <div class="newsletter-input-group">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="Enter your email address"
+              class="newsletter-input"
+              required
+              autocomplete="email"
+            />
+            <button type="submit" class="btn btn-sand">Subscribe</button>
+          </div>
+          <p class="newsletter-disclaimer">No spam, ever. Unsubscribe at any time.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">DARION</span>
+        <p class="footer-tagline">The art of modern interior living. Curated luxury furniture for discerning tastes.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" class="footer-social" aria-label="Pinterest"><i data-lucide="pinterest"></i></a>
+          <a href="#" class="footer-social" aria-label="Twitter/X"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h3 class="footer-col-title">Shop</h3>
+          <ul>
+            <li><a href="#">Living Room</a></li>
+            <li><a href="#">Bedroom</a></li>
+            <li><a href="#">Dining</a></li>
+            <li><a href="#">Office</a></li>
+            <li><a href="#">Outdoor</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col-title">Help</h3>
+          <ul>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col-title">Company</h3>
+          <ul>
+            <li><a href="#">About DARION</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 DARION. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
